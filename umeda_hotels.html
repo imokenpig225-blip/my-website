@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>大阪・梅田駅周辺ホテルガイド｜土曜泊おすすめ</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Hiragino Mincho ProN', 'Yu Mincho', 'MS Mincho', serif;
+      color: #2c2c2c;
+      background: #fafaf8;
+      line-height: 1.8;
+    }
+
+    /* ─── HERO ─── */
+    .hero {
+      background: linear-gradient(160deg, #1a2a3a 0%, #2d4a5e 60%, #3a6070 100%);
+      color: #fff;
+      text-align: center;
+      padding: 80px 24px 70px;
+    }
+    .hero .badge {
+      display: inline-block;
+      border: 1px solid rgba(255,255,255,0.4);
+      color: rgba(255,255,255,0.85);
+      font-size: 11px;
+      letter-spacing: 3px;
+      padding: 6px 20px;
+      margin-bottom: 28px;
+      text-transform: uppercase;
+    }
+    .hero h1 {
+      font-size: clamp(26px, 4vw, 40px);
+      font-weight: 400;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+    .hero h1 span { color: #b8d4e0; }
+    .hero .subtitle {
+      font-size: 15px;
+      color: rgba(255,255,255,0.7);
+      max-width: 560px;
+      margin: 0 auto;
+      font-family: 'Hiragino Kaku Gothic ProN', sans-serif;
+    }
+
+    /* ─── INTRO ─── */
+    .intro {
+      background: #fff;
+      padding: 56px 24px;
+      text-align: center;
+    }
+    .section-label {
+      font-size: 11px;
+      letter-spacing: 4px;
+      color: #7a9aaa;
+      text-transform: uppercase;
+      font-family: 'Hiragino Kaku Gothic ProN', sans-serif;
+      margin-bottom: 16px;
+    }
+    .intro h2 {
+      font-size: clamp(20px, 3vw, 28px);
+      font-weight: 400;
+      margin-bottom: 24px;
+      color: #1a2a3a;
+    }
+    .intro p {
+      max-width: 680px;
+      margin: 0 auto;
+      font-size: 15px;
+      color: #444;
+      font-family: 'Hiragino Kaku Gothic ProN', sans-serif;
+    }
+
+    /* ─── HOTELS ─── */
+    .hotels-section {
+      background: #f4f2ee;
+      padding: 64px 24px;
+    }
+    .hotels-section > .section-label,
+    .hotels-section > h2 {
+      text-align: center;
+    }
+    .hotels-section > h2 {
+      font-size: clamp(20px, 3vw, 28px);
+      font-weight: 400;
+      color: #1a2a3a;
+      margin-bottom: 40px;
+    }
+
+    .hotels-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+      max-width: 1080px;
+      margin: 0 auto;
+    }
+
+    .hotel-card {
+      background: #fff;
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+      display: flex;
+      flex-direction: column;
+    }
+    .hotel-card .card-top {
+      padding: 26px 28px 18px;
+      background: #1a2a3a;
+      color: #fff;
+    }
+    .hotel-card .tier {
+      font-size: 11px;
+      letter-spacing: 3px;
+      color: #b8d4e0;
+      text-transform: uppercase;
+      font-family: 'Hiragino Kaku Gothic ProN', sans-serif;
+      margin-bottom: 10px;
+    }
+    .hotel-card h3 {
+      font-size: 19px;
+      font-weight: 400;
+      letter-spacing: 1px;
+    }
+    .hotel-card .card-body {
+      padding: 22px 28px 28px;
+      flex: 1;
+      font-family: 'Hiragino Kaku Gothic ProN', sans-serif;
+    }
+    .hotel-card .access {
+      display: inline-block;
+      font-size: 12px;
+      color: #2d4a5e;
+      background: #eef3f5;
+      border-radius: 3px;
+      padding: 4px 12px;
+      margin-bottom: 14px;
+    }
+    .hotel-card p {
+      font-size: 14px;
+      color: #444;
+    }
+
+    /* ─── TIPS ─── */
+    .tips {
+      background: #fff;
+      padding: 60px 24px;
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .tips h2 {
+      text-align: center;
+      font-size: clamp(20px, 3vw, 26px);
+      font-weight: 400;
+      color: #1a2a3a;
+      margin-bottom: 32px;
+    }
+    .tips ul {
+      list-style: none;
+      font-family: 'Hiragino Kaku Gothic ProN', sans-serif;
+    }
+    .tips li {
+      padding: 14px 0 14px 28px;
+      border-bottom: 1px solid #eee;
+      position: relative;
+      font-size: 14px;
+      color: #444;
+    }
+    .tips li::before {
+      content: "—";
+      position: absolute;
+      left: 0;
+      color: #7a9aaa;
+    }
+
+    /* ─── BOOKING ─── */
+    .booking {
+      background: #f4f2ee;
+      padding: 56px 24px;
+      text-align: center;
+    }
+    .booking h2 {
+      font-size: clamp(20px, 3vw, 26px);
+      font-weight: 400;
+      color: #1a2a3a;
+      margin-bottom: 28px;
+    }
+    .booking-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    .booking-links a {
+      font-family: 'Hiragino Kaku Gothic ProN', sans-serif;
+      font-size: 14px;
+      text-decoration: none;
+      color: #2d4a5e;
+      border: 1px solid #2d4a5e;
+      border-radius: 3px;
+      padding: 10px 22px;
+      transition: all .2s;
+    }
+    .booking-links a:hover {
+      background: #2d4a5e;
+      color: #fff;
+    }
+
+    footer {
+      background: #1a2a3a;
+      color: rgba(255,255,255,0.6);
+      text-align: center;
+      padding: 28px 24px;
+      font-size: 12px;
+      font-family: 'Hiragino Kaku Gothic ProN', sans-serif;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <span class="badge">Osaka · Umeda</span>
+    <h1>梅田駅周辺<span>ホテルガイド</span></h1>
+    <p class="subtitle">土曜泊（2026年7月4日）に便利な、大阪・梅田駅から徒歩圏内のおすすめ宿。</p>
+  </section>
+
+  <section class="intro">
+    <p class="section-label">About</p>
+    <h2>駅近で動きやすい一泊を</h2>
+    <p>梅田はJR大阪駅・阪急・阪神・地下鉄が集まる関西最大級のターミナル。週末は人気エリアのため、土曜泊は早めの予約が安心です。立地・価格帯ごとに代表的なホテルをまとめました。</p>
+  </section>
+
+  <section class="hotels-section">
+    <p class="section-label">Recommended</p>
+    <h2>梅田駅周辺おすすめホテル</h2>
+    <div class="hotels-grid">
+
+      <div class="hotel-card">
+        <div class="card-top">
+          <div class="tier">Luxury · 駅直結</div>
+          <h3>ホテルグランヴィア大阪</h3>
+        </div>
+        <div class="card-body">
+          <span class="access">JR大阪駅 直結</span>
+          <p>駅直結で雨の日も移動が楽。和洋約100種の朝食バイキングが人気。観光・出張どちらの拠点にも便利な高層シティホテル。</p>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="card-top">
+          <div class="tier">Lifestyle · 新規開業</div>
+          <h3>キャノピー by ヒルトン大阪梅田</h3>
+        </div>
+        <div class="card-body">
+          <span class="access">大阪駅前「グラングリーン大阪」内</span>
+          <p>2024年開業のヒルトン日本初進出ライフスタイルブランド。全308室、3つの飲食施設を備えた話題のホテル。</p>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="card-top">
+          <div class="tier">Upscale · 雰囲気重視</div>
+          <h3>ホテルモントレ大阪</h3>
+        </div>
+        <div class="card-body">
+          <span class="access">JR大阪駅 徒歩約5分</span>
+          <p>ウィーンをテーマにした趣ある客室。黄色い外壁が印象的で、全室禁煙・高品質シャワーヘッド完備の上質ステイ。</p>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="card-top">
+          <div class="tier">Large · コスパ</div>
+          <h3>アパホテル&amp;リゾート〈大阪梅田駅タワー〉</h3>
+        </div>
+        <div class="card-body">
+          <span class="access">地下鉄梅田駅・JR大阪駅 アクセス良好</span>
+          <p>1,704室の超大型ホテル。大浴場を備え、リーズナブルに泊まれるのが魅力。週末でも部屋数が多く選びやすい。</p>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="card-top">
+          <div class="tier">Classic · 阪急直結圏</div>
+          <h3>大阪新阪急ホテル</h3>
+        </div>
+        <div class="card-body">
+          <span class="access">阪急大阪梅田駅 すぐ／JR大阪駅 徒歩約3分</span>
+          <p>ターミナル直結圏の老舗シティホテル。各線へのアクセスが抜群で、関西各地への移動拠点に最適。</p>
+        </div>
+      </div>
+
+      <div class="hotel-card">
+        <div class="card-top">
+          <div class="tier">Value · 駅近ビジネス</div>
+          <h3>ビジネス・駅近ホテル各種</h3>
+        </div>
+        <div class="card-body">
+          <span class="access">梅田駅 徒歩3〜5分圏</span>
+          <p>素泊まり最安3,000円台〜、朝食付き7,000円前後のプランも。価格重視なら予約サイトで横断比較を。</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="tips">
+    <h2>予約のポイント</h2>
+    <ul>
+      <li>土曜泊は週内でも料金が上がりやすいため、できれば数日前までに確保を。</li>
+      <li>「梅田駅」と一口に言ってもJR大阪駅・阪急・阪神・地下鉄で出口が異なります。利用路線に近い宿を選ぶと移動が楽。</li>
+      <li>大きな荷物がある場合は「駅直結」「徒歩3分以内」を優先すると快適。</li>
+      <li>朝食付き／大浴場付きはコスパで人気。条件を絞って比較すると選びやすい。</li>
+      <li>同じホテルでもサイトによって料金が異なるため、複数の予約サイトで価格を比較するのがおすすめ。</li>
+    </ul>
+  </section>
+
+  <section class="booking">
+    <h2>料金を比較・予約する</h2>
+    <div class="booking-links">
+      <a href="https://travel.rakuten.co.jp/yado/osaka/B.html" target="_blank" rel="noopener">楽天トラベル</a>
+      <a href="https://www.jalan.net/270000/STA_990099/" target="_blank" rel="noopener">じゃらん</a>
+      <a href="https://travel.yahoo.co.jp/station/ms9961806/" target="_blank" rel="noopener">Yahoo!トラベル</a>
+      <a href="https://www.jtb.co.jp/kokunai-hotel/list/2710006/" target="_blank" rel="noopener">JTB</a>
+      <a href="https://travel.kakaku.com/" target="_blank" rel="noopener">価格.com トラベル</a>
+      <a href="https://www.agoda.com/ja-jp/hotels-near-umeda-train-station/attractions/osaka-jp.html" target="_blank" rel="noopener">Agoda</a>
+    </div>
+  </section>
+
+  <footer>
+    ※ 掲載情報は2026年6月時点の参考です。最新の空室・料金は各予約サイトでご確認ください。
+  </footer>
+
+</body>
+</html>
